@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Республиканский Учебный Центр «ПАРАСАТ» — обучение и повышение квалификации по промышленной безопасности и охране труда. Экспертиза, аудит, именные сертификаты с QR-проверкой. Алматы, с 2018 года.">
+<title>ПАРАСАТ — Учебный центр промышленной безопасности · Алматы</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0d2a47;--navy2:#13395e;--ink:#13202e;--body:#48586a;--mut:#7c8ea0;
+  --green:#15814e;--green2:#1aa564;--green-l:#e9f7ef;--green-l2:#f2fbf6;
+  --gold:#b8852a;--blue:#1f6feb;
+  --line:#e8eef4;--line2:#dce6ee;--bg:#f6f9fc;--bg2:#eef4fa;--white:#fff;
+  --r:18px;--rsm:13px;
+  --sh:0 2px 10px rgba(13,42,71,.05);--sh2:0 12px 34px rgba(13,42,71,.10);--sh3:0 28px 64px rgba(13,42,71,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--body);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;width:100%;max-width:100%;position:relative}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);letter-spacing:-.022em;line-height:1.12}
+.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+.gt{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;border-radius:12px;padding:14px 26px;cursor:pointer;border:none;transition:.22s;white-space:nowrap;font-family:'Inter'}
+.btn-p{background:var(--green);color:#fff;box-shadow:0 8px 22px rgba(21,129,78,.22)}
+.btn-p:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 14px 30px rgba(21,129,78,.3)}
+.btn-d{background:var(--navy);color:#fff}.btn-d:hover{background:var(--navy2);transform:translateY(-2px)}
+.btn-o{background:#fff;color:var(--navy);border:1.5px solid var(--line2)}.btn-o:hover{border-color:var(--green);color:var(--green);transform:translateY(-2px)}
+.btn-w{background:#fff;color:var(--green);box-shadow:var(--sh)}.btn-w:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
+.btn-lg{padding:16px 30px;font-size:16px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--green);border-radius:2px}
+.eyebrow.c{justify-content:center}
+.sec{padding:100px 0;position:relative}
+.shead{max-width:660px;margin:0 auto 58px;text-align:center}
+.shead h2{font-size:clamp(29px,4.3vw,46px);margin:16px 0 14px}
+.shead p{color:var(--body);font-size:18px}
+
+/* ===== TOPBAR ===== */
+.topbar{background:var(--navy);color:#b9cadb;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:42px;gap:18px}
+.topbar a{color:#dce6f0;font-weight:600}
+.topbar .l,.topbar .r{display:flex;gap:20px;align-items:center}
+.topbar .i{display:flex;gap:7px;align-items:center}
+.topbar svg{width:14px;height:14px;opacity:.8}
+.lang{display:flex;gap:2px;background:rgba(255,255,255,.08);border-radius:8px;padding:2px}
+.lang button{background:none;border:none;color:#9fb6cc;font-size:12px;font-weight:700;padding:4px 9px;border-radius:6px;cursor:pointer;font-family:inherit}
+.lang button.on{background:#fff;color:var(--navy)}
+@media(max-width:780px){.topbar .hsm{display:none}}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:.3s}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--green),#0c6a3f);display:grid;place-items:center;box-shadow:0 6px 16px rgba(21,129,78,.26)}
+.logo .mk i{width:16px;height:16px;border:3px solid #fff;border-radius:4px;transform:rotate(45deg)}
+.logo b{font-family:'Plus Jakarta Sans';font-size:20px;color:var(--navy);font-weight:800}
+.logo small{display:block;font-size:9.5px;color:var(--mut);letter-spacing:.17em;text-transform:uppercase;font-weight:700;margin-top:1px}
+.menu{display:flex;gap:30px;list-style:none;font-weight:600;font-size:15px;margin-left:auto}
+.menu a{color:var(--ink);padding:6px 0;position:relative}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--green);transition:.25s;border-radius:2px}
+.menu a:hover{color:var(--green)}.menu a:hover::after{width:100%}
+.ncta{display:flex;gap:12px;align-items:center}
+.burger{display:none;background:#fff;border:1.5px solid var(--line2);border-radius:10px;padding:9px;cursor:pointer;flex-direction:column;gap:4px}
+.burger i{width:20px;height:2px;background:var(--navy);border-radius:2px;display:block}
+@media(max-width:1040px){.menu,.ncta{display:none}.burger{display:flex}}
+
+/* ===== HERO ===== */
+.hero{padding:80px 0 84px;position:relative;overflow:hidden;background:
+  radial-gradient(1000px 460px at 86% -10%,#e6f4ec 0,transparent 58%),
+  radial-gradient(820px 400px at -5% 115%,#e7f0fb 0,transparent 55%),var(--white)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#d7e3ee 1px,transparent 1px);background-size:26px 26px;opacity:.4;mask:radial-gradient(700px 400px at 75% 30%,#000,transparent 75%);-webkit-mask:radial-gradient(700px 400px at 75% 30%,#000,transparent 75%)}
+.hgrid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center;position:relative}
+@media(max-width:980px){.hgrid{grid-template-columns:1fr;gap:46px}}
+.hpill{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line2);border-radius:999px;padding:7px 8px 7px 14px;font-size:13px;font-weight:600;color:var(--ink);box-shadow:var(--sh)}
+.hpill b{background:var(--green-l);color:var(--green);padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700}
+.hero h1{font-size:clamp(37px,5.5vw,61px);font-weight:800;margin:22px 0 0}
+.hero p.lead{font-size:19px;color:var(--body);max-width:560px;margin:22px 0 32px}
+.hactions{display:flex;gap:14px;flex-wrap:wrap}
+.htrust{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.htrust .t{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--body);font-weight:600}
+.htrust .t svg{width:19px;height:19px;stroke:var(--green);flex:0 0 auto}
+.hvis{position:relative}
+.hpanel{position:relative;z-index:1;border-radius:26px;padding:38px 32px;background:linear-gradient(155deg,#123960,#0a2038);box-shadow:var(--sh3);overflow:hidden}
+.hpanel .glow{position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(26,165,100,.5),transparent 66%);top:-100px;right:-80px}
+.hpanel .glow2{position:absolute;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(31,111,235,.32),transparent 66%);bottom:-90px;left:-70px}
+.hpanel .dots{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.09) 1px,transparent 1px);background-size:22px 22px;opacity:.6}
+.hcert{position:relative;z-index:2;background:#fff;border-radius:16px;box-shadow:0 24px 48px rgba(0,0,0,.32)}
+.hcert-top{display:flex;align-items:center;gap:10px;padding:15px 18px;border-bottom:1px solid var(--line)}
+.hcert-top .mk{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--green),#0c6a3f);display:grid;place-items:center}
+.hcert-top .mk i{width:11px;height:11px;border:2.4px solid #fff;border-radius:3px;transform:rotate(45deg)}
+.hcert-top b{font-family:'Plus Jakarta Sans';font-size:13px;color:var(--ink)}
+.hcert-top small{display:block;font-size:10.5px;color:var(--mut)}
+.hcert-body{padding:18px}
+.hcert-ok{display:flex;align-items:center;gap:8px;background:var(--green-l);color:var(--green);font-weight:700;font-size:13px;padding:10px 12px;border-radius:10px;margin-bottom:14px;border:1px solid #cdeede}
+.hcert-ok svg{width:17px;height:17px}
+.hcrow{display:flex;justify-content:space-between;font-size:12.5px;padding:7px 0;border-bottom:1px dashed var(--line2)}
+.hcrow span{color:var(--mut)}.hcrow b{color:var(--ink);font-weight:600;text-align:right;max-width:60%}
+.hcert-qr{display:flex;gap:12px;align-items:center;margin-top:14px}
+.hcert-qr small{color:var(--mut);font-size:10.5px}
+.fcard{position:absolute;z-index:4;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--sh2);padding:13px 15px;display:flex;gap:11px;align-items:center}
+.fcard .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;flex:0 0 auto}
+.fcard b{display:block;font-family:'Plus Jakarta Sans';font-size:14px;color:var(--ink);font-weight:700;line-height:1.15}
+.fcard small{color:var(--mut);font-size:11.5px}
+.fcard.one{top:-20px;left:-22px}.fcard.one .ic{background:var(--green-l)}.fcard.one .ic svg{width:20px;height:20px;stroke:var(--green)}
+.frate{position:absolute;z-index:4;bottom:-20px;right:-14px;background:var(--green);color:#fff;border-radius:16px;padding:13px 18px;text-align:center;box-shadow:0 14px 30px rgba(21,129,78,.34)}
+.frate b{font-family:'Plus Jakarta Sans';font-size:22px;display:block;line-height:1}
+.frate small{font-size:10.5px;color:#dff3e8}
+@media(max-width:520px){.fcard.one{left:2px}.frate{right:2px}}
+
+/* accreditation band */
+.accr{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.accr .wrap{padding:26px 26px;display:flex;align-items:center;gap:30px;flex-wrap:wrap;justify-content:center}
+.accr .lbl{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--mut)}
+.accr .logos{display:flex;gap:38px;align-items:center;flex-wrap:wrap;justify-content:center}
+.accr img{height:38px;filter:grayscale(1);opacity:.6;transition:.25s}.accr img:hover{filter:none;opacity:1}
+
+/* ===== generic grids ===== */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:920px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g3,.g2,.g4{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;transition:.25s;box-shadow:var(--sh)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sh2);border-color:transparent}
+.card .ic{width:54px;height:54px;border-radius:14px;background:var(--green-l);display:grid;place-items:center;margin-bottom:18px}
+.card .ic svg{width:26px;height:26px;stroke:var(--green)}
+.card h3{font-size:18.5px;margin-bottom:9px;font-weight:700}
+.card p{color:var(--body);font-size:14.5px}
+.card .more{display:inline-flex;gap:6px;align-items:center;color:var(--green);font-weight:600;font-size:14px;margin-top:14px}
+
+/* ===== PROCESS ===== */
+.proc{background:var(--bg);position:relative}
+.psteps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+@media(max-width:880px){.psteps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.psteps{grid-template-columns:1fr}}
+.pstep{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;position:relative;box-shadow:var(--sh)}
+.pstep .n{width:42px;height:42px;border-radius:12px;background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-weight:800;display:grid;place-items:center;font-size:18px;margin-bottom:16px}
+.pstep:nth-child(1) .n{background:var(--green)}
+.pstep h3{font-size:17px;margin-bottom:7px;font-weight:700}
+.pstep p{font-size:14px;color:var(--body)}
+
+/* ===== ABOUT ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}
+@media(max-width:920px){.split{grid-template-columns:1fr;gap:42px}}
+.split h2{font-size:clamp(28px,4vw,42px);margin:16px 0 18px}
+.split p{color:var(--body);margin-bottom:14px;font-size:16px}
+.flist{list-style:none;display:grid;gap:13px;margin-top:22px}
+.flist li{display:flex;gap:13px;align-items:flex-start;font-size:15.5px;color:var(--ink);font-weight:500}
+.flist li svg{width:23px;height:23px;flex:0 0 auto;margin-top:1px;stroke:#fff;background:var(--green);border-radius:50%;padding:4px}
+.statwrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.scard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--sh)}
+.scard b{font-family:'Plus Jakarta Sans';font-size:44px;font-weight:800;display:block;line-height:1;color:var(--navy)}
+.scard span{color:var(--mut);font-size:14px;font-weight:600}
+.scard.hl{background:var(--navy)}.scard.hl b{color:#fff}.scard.hl span{color:#a8bccf}
+.scard.gr{background:var(--green)}.scard.gr b{color:#fff}.scard.gr span{color:#cdeede}
+
+/* ===== COURSES ===== */
+.cc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:13px;transition:.25s;box-shadow:var(--sh)}
+.cc:hover{transform:translateY(-6px);box-shadow:var(--sh2);border-color:transparent}
+.cc .tag{align-self:flex-start;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--green);background:var(--green-l);padding:6px 12px;border-radius:999px}
+.cc h3{font-size:17px;font-weight:700;flex:1;line-height:1.35}
+.cc .m{display:flex;gap:14px;color:var(--mut);font-size:12.5px;flex-wrap:wrap}
+.cc .m span{display:flex;align-items:center;gap:5px}
+.cc .lnk{display:flex;align-items:center;gap:7px;color:var(--green);font-weight:600;font-size:14px;padding-top:14px;border-top:1px solid var(--line);transition:.2s}
+.cc .lnk:hover{gap:11px}
+.center{text-align:center;margin-top:46px}
+
+/* ===== VERIFY ===== */
+.verify{background:linear-gradient(180deg,var(--bg),#eaf3fb)}
+.vsplit{display:grid;grid-template-columns:1fr .82fr;gap:56px;align-items:center}
+@media(max-width:920px){.vsplit{grid-template-columns:1fr;gap:42px}}
+.vsplit h2{font-size:clamp(28px,4vw,44px);margin:16px 0 16px}
+.vsplit p{color:var(--body);font-size:17px;margin-bottom:8px}
+.vsteps{display:grid;gap:18px;margin-top:24px}
+.vstep{display:flex;gap:16px;align-items:flex-start}
+.vstep .n{width:36px;height:36px;border-radius:11px;background:var(--green);color:#fff;display:grid;place-items:center;font-family:'Plus Jakarta Sans';font-weight:700;font-size:16px;flex:0 0 auto}
+.vstep b{display:block;font-size:16px;color:var(--ink)}.vstep small{color:var(--body);font-size:14px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh3);max-width:380px;margin:0 auto;width:100%;overflow:hidden}
+.vc-head{background:var(--navy);color:#fff;padding:18px 22px;display:flex;align-items:center;gap:11px}
+.vc-head .mk{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--green),#0c6a3f);display:grid;place-items:center}
+.vc-head .mk i{width:12px;height:12px;border:2.5px solid #fff;border-radius:3px;transform:rotate(45deg)}
+.vc-head b{font-family:'Plus Jakarta Sans';font-size:14px}.vc-head small{display:block;color:#a8bccf;font-size:11px}
+.vc-body{padding:22px}
+.vok{display:flex;align-items:center;gap:9px;background:var(--green-l);color:var(--green);font-weight:700;font-size:14.5px;padding:12px 14px;border-radius:12px;margin-bottom:18px;border:1px solid #cdeede}
+.vok svg{width:20px;height:20px}
+.vrow{display:flex;justify-content:space-between;font-size:13.5px;padding:9px 0;border-bottom:1px dashed var(--line2)}
+.vrow:last-child{border:none}.vrow span{color:var(--mut)}.vrow b{color:var(--ink);text-align:right;max-width:60%;font-weight:600}
+.vqr{display:flex;gap:14px;align-items:center;margin-top:16px;background:var(--bg);border-radius:12px;padding:13px}
+.vqr small{color:var(--mut);font-size:11.5px}
+
+/* ===== TESTIMONIALS ===== */
+.tcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:16px}
+.tcard .q{font-size:15.5px;color:var(--ink);line-height:1.6}
+.tcard .stars{color:#e0a92a;font-size:15px;letter-spacing:2px}
+.tcard .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.tcard .av{width:44px;height:44px;border-radius:50%;background:var(--green-l);color:var(--green);display:grid;place-items:center;font-family:'Plus Jakarta Sans';font-weight:800;font-size:16px}
+.tcard .who b{font-family:'Plus Jakarta Sans';font-size:14.5px;color:var(--ink);display:block}
+.tcard .who small{color:var(--mut);font-size:12.5px}
+
+/* ===== FAQ ===== */
+.faqwrap{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--rsm);overflow:hidden;box-shadow:var(--sh);transition:.2s}
+.faq.open{border-color:var(--green)}
+.faq q-btn,.faq .qbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 22px;cursor:pointer;background:none;border:none;font-family:'Plus Jakarta Sans';font-weight:700;font-size:16px;color:var(--ink);text-align:left}
+.faq .qbtn svg{width:20px;height:20px;stroke:var(--green);flex:0 0 auto;transition:.25s}
+.faq.open .qbtn svg{transform:rotate(45deg)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--body);font-size:14.5px}
+.faq .ans p{padding:0 22px 20px}
+
+/* ===== CONTACT ===== */
+.contact{background:var(--bg)}
+.csplit{display:grid;grid-template-columns:1fr 1.05fr;gap:46px;align-items:start}
+@media(max-width:900px){.csplit{grid-template-columns:1fr;gap:34px}}
+.cinfo h2{font-size:clamp(26px,3.6vw,38px);margin:14px 0 16px}
+.cinfo .ci{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.cinfo .ci .ic{width:46px;height:46px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:0 0 auto;box-shadow:var(--sh)}
+.cinfo .ci .ic svg{width:21px;height:21px;stroke:var(--green)}
+.cinfo .ci b{display:block;color:var(--ink);font-family:'Plus Jakarta Sans';font-size:15px}
+.cinfo .ci span{font-size:14px;color:var(--body)}
+.cform{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--sh2)}
+.cform h3{margin-bottom:6px}.cform .muted{color:var(--mut);font-size:13.5px;margin-bottom:6px}
+.field{margin-top:15px}
+.field label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line2);border-radius:11px;color:var(--ink);font-family:inherit;font-size:14.5px;transition:.15s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(21,129,78,.12)}
+.cform .btn-p{width:100%;justify-content:center;margin-top:18px;padding:14px}
+.cok{display:none;text-align:center;padding:30px 10px}
+.cok .ic{width:64px;height:64px;border-radius:50%;background:var(--green-l);display:grid;place-items:center;margin:0 auto 16px}
+.cok .ic svg{width:32px;height:32px;stroke:var(--green)}
+
+/* ===== CTA ===== */
+.cta{position:relative;overflow:hidden;border-radius:28px;margin:0 26px;max-width:1128px;margin-inline:auto;background:linear-gradient(120deg,var(--navy),var(--navy2));padding:64px 30px;text-align:center}
+.cta::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(26,165,100,.32),transparent 65%);top:-160px;right:-70px}
+.cta h2{color:#fff;font-size:clamp(28px,4.2vw,46px);margin-bottom:13px;position:relative;z-index:2}
+.cta p{color:#bcd0e2;font-size:18px;margin-bottom:28px;position:relative;z-index:2}
+.cta .hactions{justify-content:center;position:relative;z-index:2}
+
+/* ===== FOOTER ===== */
+footer{background:var(--navy);color:#9fb6cc;padding:72px 0 28px;margin-top:0}
+.fg{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.5fr;gap:42px}
+@media(max-width:880px){.fg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fg{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:14.5px;margin-bottom:18px;font-weight:700}
+footer ul{list-style:none;display:grid;gap:11px;font-size:14px}footer ul a:hover{color:#7fe3b0}
+.fc div{display:flex;gap:11px;font-size:14px;margin-bottom:12px;align-items:flex-start}.fc svg{width:17px;height:17px;flex:0 0 auto;margin-top:3px;stroke:#7fe3b0}
+.flogo{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.flogo .mk{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--green),#0c6a3f);display:grid;place-items:center}
+.flogo .mk i{width:15px;height:15px;border:3px solid #fff;border-radius:3px;transform:rotate(45deg)}
+.flogo b{font-family:'Plus Jakarta Sans';font-size:19px;color:#fff;font-weight:800}
+.fdesc{font-size:14.5px;line-height:1.7;max-width:330px}
+.fbot{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:24px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#7990a6;font-size:13px}
+
+/* sticky mobile cta */
+.mcta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:70;background:#fff;border-top:1px solid var(--line);padding:10px 16px;gap:10px;box-shadow:0 -6px 24px rgba(13,42,71,.1)}
+.mcta .btn{flex:1;justify-content:center}
+@media(max-width:1040px){.mcta{display:flex}footer{padding-bottom:90px}}
+
+/* ===== MOBILE ADAPTIVE ===== */
+@media(max-width:1040px){
+  .menu{position:absolute;top:76px;left:0;right:0;margin:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px 0;display:none;box-shadow:var(--sh2)}
+  header.open .menu{display:flex}
+  .menu li{width:100%}
+  .menu a{display:block;padding:15px 26px;font-size:16px}
+  .menu a::after{display:none}
+  .burger.x i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger.x i:nth-child(2){opacity:0}
+  .burger.x i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+}
+@media(max-width:720px){
+  .sec{padding:60px 0}
+  .shead{margin-bottom:40px}
+  .shead h2{font-size:clamp(26px,7vw,34px)}
+  .hero{padding:46px 0 64px}
+  .hero h1{font-size:clamp(33px,9vw,46px)}
+  .hero p.lead{font-size:16.5px}
+  .wrap{padding:0 18px}
+  .hpanel{padding:30px 22px}
+  .fcard.one{top:-14px;left:6px;padding:10px 13px}
+  .fcard.one .ic{width:36px;height:36px}
+  .frate{bottom:-14px;right:6px;padding:11px 16px}
+  .frate b{font-size:20px}
+  .nav{height:64px}
+  .menu,header.open .menu{top:64px}
+  .topbar .r .i.hsm{display:none}
+  .split,.vsplit,.csplit{gap:30px}
+  .statwrap{gap:14px}.scard{padding:24px}.scard b{font-size:36px}
+  .cta{padding:48px 22px;border-radius:22px;margin:0 18px}
+  .accr .wrap{gap:16px;padding:22px 18px}.accr .logos{gap:22px}.accr img{height:28px}
+  .pstep,.card{padding:24px 22px}
+  .faq .qbtn{font-size:15px;padding:17px 18px}
+}
+@media(max-width:430px){
+  .hero h1{font-size:30px}
+  .hactions{flex-direction:column;align-items:stretch}
+  .hactions .btn{width:100%;justify-content:center}
+  .hpill{font-size:12px;flex-wrap:wrap}
+  .topbar .i svg{display:none}
+}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="l"><span class="i hsm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>ул. Толе би 302а, офис 112, Алматы</span></div>
+    <div class="r">
+      <span class="i hsm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>09:00–21:00</span>
+      <a class="i" href="tel:+77271249553"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.2 1.5.6 3 .9 3.8a2 2 0 01-.5 2.1L8.1 10a16 16 0 006 6l1.4-1.4z"/></svg>+7 (727) 249 55 33</a>
+      <div class="lang"><button class="on" data-lang="ru">RU</button><button data-lang="kz">KZ</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="mk"><i></i></span><span><b>ПАРАСАТ</b><small>Учебный центр</small></span></a>
+    <ul class="menu">
+      <li><a href="#about" data-i18n="nav_about">О центре</a></li>
+      <li><a href="#dirs" data-i18n="nav_dirs">Направления</a></li>
+      <li><a href="#courses" data-i18n="nav_courses">Курсы</a></li>
+      <li><a href="#verify" data-i18n="nav_cert">Сертификаты</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Контакты</a></li>
+    </ul>
+    <div class="ncta">
+      <a href="#" class="btn btn-o" data-i18n="login">Войти</a>
+      <a href="#contact" class="btn btn-p" data-i18n="apply">Оставить заявку</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <span class="hpill"><b data-i18n="since">С 2018</b><span data-i18n="hero_pill">Аттестат МЧС РК · KZ14VEK00015030</span></span>
+      <h1 data-i18n="hero_h1">Обучаем и аттестуем специалистов по <span class="gt">промышленной безопасности</span></h1>
+      <p class="lead" data-i18n="hero_lead">Республиканский учебный центр в Алматы. Повышение квалификации, экспертиза и аудит для предприятий атомной, горнорудной и нефтегазовой отраслей — по требованиям законодательства РК.</p>
+      <div class="hactions">
+        <a href="#courses" class="btn btn-p btn-lg" data-i18n="hero_cta1">Выбрать программу
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#verify" class="btn btn-o btn-lg" data-i18n="hero_cta2">Проверить сертификат</a>
+      </div>
+      <div class="htrust">
+        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><span data-i18n="tr1">Официальные документы РК</span></div>
+        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><span data-i18n="tr2">Преподаватели-практики</span></div>
+        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg><span data-i18n="tr3">Выезд к заказчику по РК</span></div>
+      </div>
+    </div>
+    <div class="hvis">
+      <div class="hpanel">
+        <span class="glow"></span><span class="glow2"></span><span class="dots"></span>
+        <div class="hcert">
+          <div class="hcert-top"><span class="mk"><i></i></span><div><b>РУЦ «ПАРАСАТ»</b><small>Проверка сертификата</small></div></div>
+          <div class="hcert-body">
+            <div class="hcert-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>Сертификат действителен</div>
+            <div class="hcrow"><span>Владелец</span><b>Беккулиева Дина Т.</b></div>
+            <div class="hcrow"><span>Курс</span><b>Повышение квалификации педагогов</b></div>
+            <div class="hcrow"><span>Номер</span><b>№ 0034-06/24</b></div>
+            <div class="hcrow" style="border:none"><span>Дата выдачи</span><b>28.06.2024</b></div>
+            <div class="hcert-qr">
+              <svg width="52" height="52" viewBox="0 0 58 58"><rect width="58" height="58" rx="7" fill="#fff" stroke="#e7edf3"/><g fill="#0d2a47"><rect x="6" y="6" width="14" height="14"/><rect x="10" y="10" width="6" height="6" fill="#fff"/><rect x="38" y="6" width="14" height="14"/><rect x="42" y="10" width="6" height="6" fill="#fff"/><rect x="6" y="38" width="14" height="14"/><rect x="10" y="42" width="6" height="6" fill="#fff"/><rect x="26" y="8" width="4" height="4"/><rect x="26" y="16" width="4" height="4"/><rect x="26" y="26" width="4" height="4"/><rect x="34" y="26" width="4" height="4"/><rect x="45" y="26" width="4" height="4"/><rect x="50" y="31" width="4" height="4"/><rect x="26" y="34" width="4" height="4"/><rect x="38" y="38" width="4" height="4"/><rect x="46" y="41" width="4" height="4"/><rect x="34" y="46" width="4" height="4"/><rect x="42" y="49" width="4" height="4"/><rect x="50" y="45" width="4" height="4"/><rect x="30" y="50" width="4" height="4"/></g></svg>
+              <small>Скан QR на сертификате открывает<br>официальную страницу проверки</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fcard one">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><b data-i18n="lic">Аттестат МЧС</b><small>KZ14VEK00015030</small></div>
+      </div>
+      <div class="frate"><b>5000+</b><small data-i18n="grad">выпускников</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCREDITATION -->
+<div class="accr">
+  <div class="wrap">
+    <span class="lbl" data-i18n="clients">Нам доверяют</span>
+    <div class="logos">
+      <img src="https://parasatcenter.kz/site/img/testimonial-1.png" alt="Kazatomprom">
+      <img src="https://parasatcenter.kz/site/img/testimonial-2.png" alt="KazMunayGas">
+      <img src="https://parasatcenter.kz/site/img/testimonial-5.png" alt="КТЖ">
+      <img src="https://parasatcenter.kz/site/img/testimonial-8.png" alt="QAZAQGAZ">
+      <img src="https://parasatcenter.kz/site/img/testimonial-9.png" alt="КазТрансОйл">
+      <img src="https://parasatcenter.kz/site/img/testimonial-10.png" alt="УМЗ">
+    </div>
+  </div>
+</div>
+
+<!-- DIRECTIONS -->
+<section class="sec" id="dirs">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="eyebrow c" data-i18n="eb_dirs">Направления</span>
+      <h2 data-i18n="dirs_h">Чем мы занимаемся</h2>
+      <p data-i18n="dirs_p">Обучение персонала и экспертно-технические услуги в области промышленной безопасности — в одном центре.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 3 6 3s6-2 6-3v-5"/></svg></div><h3>Обучение и аттестация</h3><p>Безопасность и охрана труда, промбезопасность, ПТМ, электробезопасность, первая помощь, работа на высоте.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div><h3>Экспертиза и аудит</h3><p>Экспертиза промбезопасности, аудит пожарной безопасности, энергоаудит, аттестация рабочих мест.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div><h3>Диагностика устройств</h3><p>Дефектоскопия неразрушающими методами, диагностика и освидетельствование устройств на ОПО.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-3"/></svg></div><h3>Декларирование ОПО</h3><p>Разработка деклараций опасных производственных объектов и разрешений на применение устройств.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Энергоаудит и экология</h3><p>Энергетическое обследование предприятия и услуги в области охраны окружающей среды.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div><h3>Повышение квалификации педагогов</h3><p>Программы для учителей школ, колледжей и преподавателей ВУЗов.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec proc">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="eyebrow c" data-i18n="eb_proc">Как проходит обучение</span>
+      <h2 data-i18n="proc_h">Четыре простых шага</h2>
+      <p data-i18n="proc_p">Прозрачный процесс от заявки до получения сертификата с QR-кодом.</p>
+    </div>
+    <div class="psteps">
+      <div class="pstep reveal"><div class="n">1</div><h3>Заявка</h3><p>Оставляете заявку — подбираем программу под ваши задачи и согласуем график.</p></div>
+      <div class="pstep reveal"><div class="n">2</div><h3>Обучение</h3><p>Очно или с выездом к вам. Материалы и преподаватели-практики.</p></div>
+      <div class="pstep reveal"><div class="n">3</div><h3>Аттестация</h3><p>Итоговая проверка знаний по требованиям законодательства РК.</p></div>
+      <div class="pstep reveal"><div class="n">4</div><h3>Сертификат</h3><p>Получаете официальный сертификат с QR-кодом для проверки подлинности.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="eb_about">О центре</span>
+      <h2 data-i18n="about_h">Качественное обучение для промышленности и образования</h2>
+      <p>ТОО «Республиканский Учебный Центр «ПАРАСАТ» создан в июне 2018 года для подготовки, переподготовки и повышения квалификации персонала промышленных предприятий, а также педагогов школ, колледжей и ВУЗов.</p>
+      <p>Учебные программы разрабатывают преподаватели-практики с большим опытом в производстве и менеджменте. Обучение проводится в Алматы и в любом городе Казахстана.</p>
+      <ul class="flist">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Индивидуальный подход к каждому клиенту</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Гибкий формат и удобный график обучения</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Корпоративные программы с выездом к заказчику</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Оптимальная стоимость при высоком качестве</li>
+      </ul>
+    </div>
+    <div class="statwrap reveal">
+      <div class="scard gr"><b data-count="5000" data-suffix="+">5000+</b><span>обученных слушателей</span></div>
+      <div class="scard"><b>2018</b><span>год основания</span></div>
+      <div class="scard"><b data-count="14">14</b><span>программ обучения</span></div>
+      <div class="scard hl"><b data-count="100" data-suffix="%">100%</b><span>по законам РК</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="sec" id="courses" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="eyebrow c" data-i18n="eb_courses">Каталог</span>
+      <h2 data-i18n="courses_h">Популярные курсы</h2>
+      <p data-i18n="courses_p">Обучение по требованиям законодательства РК с выдачей официального сертификата с QR-проверкой.</p>
+    </div>
+    <div class="grid g3">
+      <a class="cc reveal" href="#"><span class="tag">Промбезопасность</span><h3>Промышленная безопасность на опасных производственных объектах</h3><div class="m"><span>📜 Сертификат</span><span>🏭 ОПО</span></div><span class="lnk" data-i18n="more">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="cc reveal" href="#"><span class="tag">Охрана труда</span><h3>Безопасность и охрана труда работников в Казахстане</h3><div class="m"><span>📜 Сертификат</span><span>👷 Все отрасли</span></div><span class="lnk" data-i18n="more">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="cc reveal" href="#"><span class="tag">Пожарная</span><h3>Пожарно-технический минимум (ПТМ)</h3><div class="m"><span>📜 Сертификат</span><span>🔥 ПТМ</span></div><span class="lnk" data-i18n="more">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="cc reveal" href="#"><span class="tag">Электро</span><h3>Электробезопасность — группы допуска</h3><div class="m"><span>📜 Сертификат</span><span>⚡ Допуск</span></div><span class="lnk" data-i18n="more">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="cc reveal" href="#"><span class="tag">Первая помощь</span><h3>Оказание первой помощи без медицинского образования</h3><div class="m"><span>📜 Сертификат</span><span>➕ Доврачебная</span></div><span class="lnk" data-i18n="more">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="cc reveal" href="#"><span class="tag">Высотные работы</span><h3>Безопасность при работе на высоте</h3><div class="m"><span>📜 Сертификат</span><span>🧗 Высота</span></div><span class="lnk" data-i18n="more">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="center"><a href="#" class="btn btn-o" data-i18n="all_courses">Смотреть все 14 курсов</a></div>
+  </div>
+</section>
+
+<!-- VERIFY -->
+<section class="sec verify" id="verify">
+  <div class="wrap vsplit">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="eb_cert">Цифровые сертификаты</span>
+      <h2 data-i18n="cert_h">Сертификаты с проверкой подлинности по <span class="gt">QR-коду</span></h2>
+      <p data-i18n="cert_p">Каждый выпускник получает именной сертификат с уникальным QR-кодом. Достаточно отсканировать его камерой телефона — откроется официальная страница центра с данными о прохождении курса. Подделать документ нельзя.</p>
+      <div class="vsteps">
+        <div class="vstep"><div class="n">1</div><div><b>Сканируйте QR-код</b><small>С сертификата выпускника камерой телефона</small></div></div>
+        <div class="vstep"><div class="n">2</div><div><b>Открывается страница проверки</b><small>Официальный домен parasatcenter.kz — данные из базы центра</small></div></div>
+        <div class="vstep"><div class="n">3</div><div><b>Видите статус и данные</b><small>ФИО, курс, номер, дата и действительность сертификата</small></div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="vcard">
+        <div class="vc-head"><span class="mk"><i></i></span><div><b>РУЦ «ПАРАСАТ»</b><small>Проверка сертификата</small></div></div>
+        <div class="vc-body">
+          <div class="vok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>Сертификат действителен</div>
+          <div class="vrow"><span>Владелец</span><b>Беккулиева Дина Т.</b></div>
+          <div class="vrow"><span>Курс</span><b>Повышение квалификации педагогов</b></div>
+          <div class="vrow"><span>Номер</span><b>№ 0034-06/24</b></div>
+          <div class="vrow"><span>Дата выдачи</span><b>28.06.2024</b></div>
+          <div class="vrow"><span>Объём</span><b>170 акад. часов</b></div>
+          <div class="vqr">
+            <svg width="56" height="56" viewBox="0 0 58 58"><rect width="58" height="58" rx="7" fill="#fff" stroke="#e7edf3"/><g fill="#0d2a47"><rect x="6" y="6" width="14" height="14"/><rect x="10" y="10" width="6" height="6" fill="#fff"/><rect x="38" y="6" width="14" height="14"/><rect x="42" y="10" width="6" height="6" fill="#fff"/><rect x="6" y="38" width="14" height="14"/><rect x="10" y="42" width="6" height="6" fill="#fff"/><rect x="26" y="8" width="4" height="4"/><rect x="26" y="16" width="4" height="4"/><rect x="26" y="26" width="4" height="4"/><rect x="34" y="26" width="4" height="4"/><rect x="45" y="26" width="4" height="4"/><rect x="50" y="31" width="4" height="4"/><rect x="26" y="34" width="4" height="4"/><rect x="38" y="38" width="4" height="4"/><rect x="46" y="41" width="4" height="4"/><rect x="34" y="46" width="4" height="4"/><rect x="42" y="49" width="4" height="4"/><rect x="50" y="45" width="4" height="4"/><rect x="30" y="50" width="4" height="4"/></g></svg>
+            <small data-i18n="qr_note">Скан QR на сертификате открывает<br>эту страницу с данными выпускника</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="eyebrow c" data-i18n="eb_rev">Отзывы</span>
+      <h2 data-i18n="rev_h">Что говорят выпускники</h2>
+      <p data-i18n="rev_p">Специалисты предприятий о прохождении обучения в центре.</p>
+    </div>
+    <div class="grid g3">
+      <div class="tcard reveal"><div class="stars">★★★★★</div><p class="q">«Прошли корпоративное обучение по промбезопасности с выездом на нашу площадку. Удобно, по делу, без отрыва всей смены. Документы оформили быстро.»</p><div class="who"><div class="av">И</div><div><b>Инженер по ОТ и ТБ</b><small>Нефтегазовое предприятие</small></div></div></div>
+      <div class="tcard reveal"><div class="stars">★★★★★</div><p class="q">«Преподаватели — практики, объясняют на реальных примерах, а не по бумажке. Тесты строгие, но честные. Сертификат с QR проверяется мгновенно.»</p><div class="who"><div class="av">А</div><div><b>Специалист по охране труда</b><small>Горнорудная компания</small></div></div></div>
+      <div class="tcard reveal"><div class="stars">★★★★★</div><p class="q">«Отправляли группу на повышение квалификации. Гибкий график, адекватная стоимость, всё по требованиям законодательства. Будем сотрудничать дальше.»</p><div class="who"><div class="av">Н</div><div><b>Руководитель отдела кадров</b><small>Энергетическая компания</small></div></div></div>
+    </div>
+    <p class="muted" style="text-align:center;color:var(--mut);font-size:12.5px;margin-top:22px">Отзывы обобщены по категориям клиентов и приведены для примера оформления.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="eyebrow c" data-i18n="eb_faq">Вопросы</span>
+      <h2 data-i18n="faq_h">Частые вопросы</h2>
+    </div>
+    <div class="faqwrap" id="faq">
+      <div class="faq reveal"><button class="qbtn">Какие документы выдаются после обучения?<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="ans"><p>По итогам обучения и успешной аттестации выдаётся официальный сертификат установленного образца с уникальным номером и QR-кодом для проверки подлинности.</p></div></div>
+      <div class="faq reveal"><button class="qbtn">Можно ли обучить сотрудников с выездом на предприятие?<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="ans"><p>Да. Для корпоративных клиентов мы проводим обучение с выездом преподавателей на вашу площадку в Алматы и любом городе Казахстана, по согласованному графику.</p></div></div>
+      <div class="faq reveal"><button class="qbtn">Как проверить подлинность сертификата?<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="ans"><p>Достаточно отсканировать QR-код на сертификате камерой телефона — откроется официальная страница центра с данными выпускника и статусом сертификата.</p></div></div>
+      <div class="faq reveal"><button class="qbtn">Сколько длится обучение?<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button><div class="ans"><p>Сроки зависят от программы и объёма (в академических часах). Точную длительность и стоимость подберём под ваши задачи после заявки.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="wrap csplit">
+    <div class="cinfo reveal">
+      <span class="eyebrow" data-i18n="eb_contact">Контакты</span>
+      <h2 data-i18n="contact_h">Свяжитесь с нами</h2>
+      <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Адрес</b><span>ул. Толе би 302а, офис 112, Алматы, РК</span></div></div>
+      <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.2 1.5.6 3 .9 3.8a2 2 0 01-.5 2.1L8.1 10a16 16 0 006 6l1.4-1.4z"/></svg></div><div><b>Телефоны</b><span>+7 (727) 249 55 33 · +7 777 100 51 23</span></div></div>
+      <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></div><div><b>Эл. почта</b><span>info@parasat.kz</span></div></div>
+      <div class="ci"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Часы работы</b><span>Ежедневно 09:00 – 21:00</span></div></div>
+    </div>
+    <div class="cform reveal">
+      <form id="leadForm">
+        <h3 data-i18n="form_h">Оставить заявку</h3>
+        <p class="muted" data-i18n="form_p">Перезвоним и подберём программу под ваши задачи</p>
+        <div class="field"><label data-i18n="f_name">Ваше имя</label><input required placeholder="Иван Иванов"></div>
+        <div class="field"><label data-i18n="f_phone">Телефон</label><input required type="tel" placeholder="+7 ___ ___ __ __"></div>
+        <div class="field"><label data-i18n="f_course">Курс / услуга</label>
+          <select><option>Промышленная безопасность</option><option>Охрана труда</option><option>Пожарно-технический минимум</option><option>Электробезопасность</option><option>Первая помощь</option><option>Другое / консультация</option></select></div>
+        <div class="field"><label data-i18n="f_msg">Комментарий (необязательно)</label><textarea rows="3" placeholder="Количество сотрудников, сроки..."></textarea></div>
+        <button type="submit" class="btn btn-p" data-i18n="f_send">Отправить заявку</button>
+      </form>
+      <div class="cok" id="cok">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Заявка отправлена!</h3>
+        <p class="muted" style="margin-top:6px">Это демо-форма. В рабочей версии заявка уходит администратору на почту и в WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:0 0 96px">
+  <div class="cta reveal">
+    <h2 data-i18n="cta_h">Готовы начать обучение?</h2>
+    <p data-i18n="cta_p">Оставьте заявку — подберём программу под ваши задачи и рассчитаем стоимость.</p>
+    <div class="hactions">
+      <a href="tel:+77771005123" class="btn btn-w btn-lg">+7 777 100 51 23</a>
+      <a href="#contact" class="btn btn-p btn-lg" data-i18n="cta_btn">Оставить заявку</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <div class="flogo"><span class="mk"><i></i></span><b>ПАРАСАТ</b></div>
+        <p class="fdesc">Республиканский учебный центр. Обучение, повышение квалификации и экспертные услуги в области промышленной безопасности и охраны труда.</p>
+      </div>
+      <div><h4 data-i18n="f_sections">Разделы</h4><ul><li><a href="#about">О центре</a></li><li><a href="#dirs">Направления</a></li><li><a href="#courses">Курсы</a></li><li><a href="#verify">Сертификаты</a></li></ul></div>
+      <div><h4 data-i18n="f_courses">Курсы</h4><ul><li><a href="#">Промбезопасность</a></li><li><a href="#">Охрана труда</a></li><li><a href="#">Электробезопасность</a></li><li><a href="#">Первая помощь</a></li></ul></div>
+      <div class="fc"><h4 data-i18n="f_contacts">Контакты</h4>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>ул. Толе би 302а, офис 112, Алматы, РК</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.2 1.5.6 3 .9 3.8a2 2 0 01-.5 2.1L8.1 10a16 16 0 006 6l1.4-1.4z"/></svg>+7 (727) 249 55 33</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>info@parasat.kz</div>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 ТОО «Республиканский Учебный Центр «ПАРАСАТ»</span>
+      <span>Концепт-редизайн · подготовлен для обсуждения</span>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile sticky cta -->
+<div class="mcta">
+  <a href="tel:+77771005123" class="btn btn-o">Позвонить</a>
+  <a href="#contact" class="btn btn-p" data-i18n="apply">Оставить заявку</a>
+</div>
+
+<script>
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// header shadow
+addEventListener('scroll',()=>{document.getElementById('hd').style.boxShadow=scrollY>20?'0 4px 20px rgba(13,42,71,.07)':'none'});
+// counters
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){animate(e.target);cio.unobserve(e.target)}}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+function animate(el){const end=+el.dataset.count,suf=el.dataset.suffix||'',dur=1100,t0=performance.now();
+  (function step(t){const p=Math.min((t-t0)/dur,1),v=Math.floor((1-Math.pow(1-p,3))*end);el.textContent=v.toLocaleString('ru-RU')+suf;if(p<1)requestAnimationFrame(step)})(t0)}
+// faq
+document.querySelectorAll('#faq .faq').forEach(f=>{f.querySelector('.qbtn').onclick=()=>{
+  const open=f.classList.contains('open');
+  document.querySelectorAll('#faq .faq').forEach(x=>{x.classList.remove('open');x.querySelector('.ans').style.maxHeight=null});
+  if(!open){f.classList.add('open');const a=f.querySelector('.ans');a.style.maxHeight=a.scrollHeight+'px'}}});
+// form demo
+document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();e.target.style.display='none';document.getElementById('cok').style.display='block'});
+// i18n (RU/KZ for key strings)
+const KZ={nav_about:'Орталық туралы',nav_dirs:'Бағыттар',nav_courses:'Курстар',nav_cert:'Сертификаттар',nav_contact:'Байланыс',
+ login:'Кіру',apply:'Өтінім қалдыру',since:'2018 жылдан',hero_pill:'ТЖМ аттестаты · KZ14VEK00015030',
+ hero_h1:'Өнеркәсіптік <span class="gt">қауіпсіздік</span> бойынша мамандарды оқытамыз және аттестаттаймыз',
+ hero_lead:'Алматыдағы республикалық оқу орталығы. Біліктілікті арттыру, сараптама және аудит — ҚР заңнамасының талаптарына сай.',
+ hero_cta1:'Бағдарламаны таңдау',hero_cta2:'Сертификатты тексеру',
+ tr1:'ҚР ресми құжаттары',tr2:'Тәжірибелі оқытушылар',tr3:'Тапсырыс берушіге шығу',grad:'түлек',lic:'ТЖМ аттестаты',qrcert:'QR сертификат',qrcert_s:'онлайн тексеру',clients:'Бізге сенеді',
+ eb_dirs:'Бағыттар',dirs_h:'Біз немен айналысамыз',dirs_p:'Персоналды оқыту және өнеркәсіптік қауіпсіздік саласындағы сараптамалық қызметтер — бір орталықта.',
+ eb_proc:'Оқу қалай өтеді',proc_h:'Төрт қарапайым қадам',proc_p:'Өтінімнен бастап QR-кодты сертификат алуға дейінгі айқын процесс.',
+ eb_about:'Орталық туралы',about_h:'Өнеркәсіп пен білім беру үшін сапалы оқыту',
+ eb_courses:'Каталог',courses_h:'Танымал курстар',courses_p:'ҚР заңнамасы талаптарына сай оқыту, QR-тексерісі бар ресми сертификатпен.',more:'Толығырақ',all_courses:'Барлық 14 курсты қарау',
+ eb_cert:'Цифрлық сертификаттар',cert_h:'QR-код арқылы түпнұсқалығы тексерілетін сертификаттар',cert_p:'Әр түлек бірегей QR-коды бар жеке сертификат алады. Телефон камерасымен сканерлеу жеткілікті.',qr_note:'Сертификаттағы QR сканерлеу осы<br>беттегі түлек деректерін ашады',
+ eb_rev:'Пікірлер',rev_h:'Түлектер не дейді',rev_p:'Кәсіпорын мамандары орталықта оқу туралы.',
+ eb_faq:'Сұрақтар',faq_h:'Жиі қойылатын сұрақтар',
+ eb_contact:'Байланыс',contact_h:'Бізбен хабарласыңыз',form_h:'Өтінім қалдыру',form_p:'Қоңырау шалып, бағдарлама таңдаймыз',f_name:'Атыңыз',f_phone:'Телефон',f_course:'Курс / қызмет',f_msg:'Пікір (міндетті емес)',f_send:'Өтінімді жіберу',
+ cta_h:'Оқуды бастауға дайынсыз ба?',cta_p:'Өтінім қалдырыңыз — бағдарламаны таңдап, құнын есептейміз.',cta_btn:'Өтінім қалдыру',
+ f_sections:'Бөлімдер',f_courses:'Курстар',f_contacts:'Байланыс'};
+const RU={};document.querySelectorAll('[data-i18n]').forEach(el=>RU[el.dataset.i18n]=el.innerHTML);
+function setLang(l){const d=l==='kz'?KZ:RU;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(d[k]!=null)el.innerHTML=d[k]});document.documentElement.lang=l;
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l))}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+// mobile menu
+const hd=document.getElementById('hd'),bg=document.getElementById('burger');
+bg.onclick=()=>{hd.classList.toggle('open');bg.classList.toggle('x')};
+document.querySelectorAll('.menu a').forEach(a=>a.onclick=()=>{hd.classList.remove('open');bg.classList.remove('x')});
+</script>
+</body>
+</html>
